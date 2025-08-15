@@ -1,0 +1,172 @@
+{
+  "Adobe": {
+    "reviews": [
+      {
+        "title": "",
+        "body": "Best Place to Work!",
+        "rating": "5",
+        "job_title": "Current employee - Renewal Sales Specialist"
+      },
+      {
+        "title": "",
+        "body": "Best place to work",
+        "rating": "5",
+        "job_title": "Current employee - Product Manager"
+      },
+      {
+        "title": "",
+        "body": "A Great Place to Work (with a few big-company trade-offs)",
+        "rating": "4",
+        "job_title": "Current employee - Data Science Manager"
+      },
+      {
+        "title": "",
+        "body": "Creative freedom, thoughtful team, and great brand alignment",
+        "rating": "5",
+        "job_title": "Contracted Influencer"
+      }
+    ],
+    "rating_summary": {
+      "ratingValue": "4.2",
+      "ratingCount": "11356",
+      "bestRating": "5",
+      "worstRating": "1"
+    }
+  },
+  "Google": {
+    "reviews": [
+      {
+        "title": "",
+        "body": "Great company",
+        "rating": "5",
+        "job_title": "Current employee - Software Test Engineer"
+      },
+      {
+        "title": "",
+        "body": "Moving at the speed of light, burn out is inevitable",
+        "rating": "4",
+        "job_title": "Former employee - Program Manager"
+      },
+      {
+        "title": "",
+        "body": "Great balance between big-company security and fun, fast-moving projects",
+        "rating": "5",
+        "job_title": "Current employee - Software Engineer III"
+      },
+      {
+        "title": "",
+        "body": "The best place I've worked and also the most demanding.",
+        "rating": "5",
+        "job_title": "Anonymous employee"
+      }
+    ],
+    "rating_summary": {
+      "ratingValue": "4.3",
+      "ratingCount": "64369",
+      "bestRating": "5",
+      "worstRating": "1"
+    }
+  },
+  "UPMC": {
+    "reviews": [
+      {
+        "title": "",
+        "body": "Manager IT",
+        "rating": "5",
+        "job_title": "Current employee - Manager"
+      },
+      {
+        "title": "",
+        "body": "Not terrible, but extremely high expectations/high workload for meh/average pay",
+        "rating": "3",
+        "job_title": "Former employee - Senior COB Specialist"
+      },
+      {
+        "title": "",
+        "body": "Mixed bag",
+        "rating": "3",
+        "job_title": "Current employee - Anonymous employee"
+      },
+      {
+        "title": "",
+        "body": "Scheduler",
+        "rating": "3",
+        "job_title": "Current employee - Central Scheduler"
+      }
+    ],
+    "rating_summary": {
+      "ratingValue": "3.2",
+      "ratingCount": "5250",
+      "bestRating": "5",
+      "worstRating": "1"
+    }
+  },
+  "Stellantis": {
+    "reviews": [
+      {
+        "title": "",
+        "body": "Logistics Manager",
+        "rating": "5",
+        "job_title": "Current employee - Logistics Manager"
+      },
+      {
+        "title": "",
+        "body": "Great place but can be demanding",
+        "rating": "3",
+        "job_title": "Former employee - Infrastructure and application specialist"
+      },
+      {
+        "title": "",
+        "body": "Not adaptive to change and old school",
+        "rating": "3",
+        "job_title": "Current employee - Software Supervisor"
+      },
+      {
+        "title": "",
+        "body": "I really enjoyed my time and job there. As long as you did your job when expected. You had not concerns. I learned alot.",
+        "rating": "4",
+        "job_title": "Former employee - Material Handler/Forklift Operator"
+      }
+    ],
+    "rating_summary": {
+      "ratingValue": "3.6",
+      "ratingCount": "7919",
+      "bestRating": "5",
+      "worstRating": "1"
+    }
+  },
+  "Raymond James": {
+    "reviews": [
+      {
+        "title": "",
+        "body": "Great Work Culture",
+        "rating": "5",
+        "job_title": "Current employee - AML/EDD Analyst"
+      },
+      {
+        "title": "",
+        "body": "Out of Touch Employer",
+        "rating": "2",
+        "job_title": "Former employee - Senior Branch Examiner"
+      },
+      {
+        "title": "",
+        "body": "Not bad",
+        "rating": "3",
+        "job_title": "Current employee - Exeucitve Assistant"
+      },
+      {
+        "title": "",
+        "body": "HR doesn’t look at the full picture",
+        "rating": "1",
+        "job_title": "Former employee - Team Lead"
+      }
+    ],
+    "rating_summary": {
+      "ratingValue": "4.1",
+      "ratingCount": "2764",
+      "bestRating": "5",
+      "worstRating": "1"
+    }
+  }
+}
